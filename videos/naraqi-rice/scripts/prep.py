@@ -6,7 +6,7 @@ sys.path.insert(0, "scripts")
 OUT = "film/assets/img"; os.makedirs(OUT, exist_ok=True)
 
 # اقتصاصات مشتقة: (المصدر، x0، y0، العرض كنسبة)
-CROPS = {"S1c": ("S1", .15, .35, .70), "S2c": ("S2", .25, .30, .55), "S5c": ("S5", .20, .25, .60), "S6c": ("S6", .18, .30, .64)}
+CROPS = {"S1c": ("S1", .15, .35, .70), "S2c": ("S2", .25, .30, .55), "S5c": ("S5", .20, .25, .60), "S6h1": ("S6", .19, .38, .62), "S6h2": ("S6", .28, .45, .45), "S7c": ("S7", .35, .40, .60)}
 VIDS = {"C1", "C2", "C4"}   # لقطات فيديو حقيقية (film/assets/vid/ID.webm)؛ خريطة العمق من الإطار الأول
 T = [
  ("C1", ("l1", 0.0), "in", dict(vid=1, dust=.2)),
@@ -15,13 +15,13 @@ T = [
  ("S3", ("l4", 0.0), "left", dict(dust=.8, shake=.2)), ("S2c", ("l4", 5.5), "in", dict(dust=.6)),
  ("S4", ("l5", 0.0), "push", dict(rays=.6, glow=[.5, .45, .12])), ("S5", ("l5", 4.5), "in", dict(rays=.5, dust=.4)),
  ("S5c", ("l6", 0.0), "orbit", dict(rays=.6, dust=.5)),
- ("S6", ("l7", 0.0), "push", dict(glow=[.5, .55, .10], flick=.4)),
+ ("S6h1", ("l7", 0.0), "push", dict(glow=[.5, .45, .12], flick=.4)),
  ("C7", ("l8", 0.0), "push", dict(glow=[.5, .55, .13], dust=.5)),
  ("C2", ("l9", 0.0), "in", dict(vid=1)), ("C4", ("l9", 4.2), "in", dict(vid=1)), ("C5", ("l9", 8.0), "push", dict(dust=.3)),
  ("S8", ("l10", 0.0), "in", dict(flick=.7)),
- ("S7", ("l11", 0.0), "push", dict(flick=.5)), ("C6", ("l11", 4.5), "in", dict(flick=.4)),
+ ("S7c", ("l11", 0.0), "push", dict(flick=.5)), ("C6", ("l11", 4.5), "in", dict(flick=.4)),
  ("C8", ("l12", 0.0), "push", dict(desat=.5)),
- ("S6c", ("l13", 0.0), "in", dict(desat=.3, dust=.3)),
+ ("S6h2", ("l13", 0.0), "in", dict(desat=.3, dust=.3)),
 ]
 FALLBACK = {}
 def src_path(i):
