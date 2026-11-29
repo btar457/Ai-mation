@@ -11,5 +11,5 @@ if not os.path.exists(img):
     shutil.copy(r[0]["path"] if isinstance(r[0], dict) else r[0], img); print("img ok", sid, flush=True)
 t = time.time()
 w = Client("zerogpu-aoti/wan2-2-fp8da-aoti-faster", verbose=False)
-v, _ = w.predict(handle_file(img), motion, 6, "static, still image, blurry, deformed hands, extra fingers, text, watermark", 5.0, 1, 1, 42, True, api_name="/generate_video")
+v, _ = w.predict(handle_file(img), motion, 6, "static, still image, blurry, deformed hands, extra fingers, text, watermark", float(os.environ.get("DUR", 5.0)), 1, 1, 42, True, api_name="/generate_video")
 shutil.copy(v["video"] if isinstance(v, dict) else v, f"clips/{sid}.mp4"); print("clip ok", sid, round(time.time() - t), "s", flush=True)
