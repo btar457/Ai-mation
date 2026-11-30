@@ -11,8 +11,8 @@ VIDS = {"C1", "C2", "C4"}   # لقطات فيديو حقيقية (film/assets/vi
 T = [
  ("C1", ("l1", 0.0), "in", dict(vid=1, dust=.2)),
  ("S1", ("l2", 0.0), "in", dict(flick=.6, dust=.3)), ("S1c", ("l2", 8.0), "push", dict(flick=.6)),
- ("S2", ("l3", 0.0), "push", dict(dust=.7)),
- ("S3", ("l4", 0.0), "left", dict(dust=.8, shake=.2)), ("S2c", ("l4", 5.5), "in", dict(dust=.6)),
+ ("S2", ("l3", 0.0), "push", dict(dust=.7)), ("WADI", ("l3", 2.85), "in", dict(dust=.3)),
+ ("S3", ("l4", 1.0), "left", dict(dust=.8, shake=.2)), ("S2c", ("l4", 5.5), "in", dict(dust=.6)),
  ("S4", ("l5", 0.0), "push", dict(rays=.6, glow=[.5, .45, .12])), ("S5", ("l5", 4.5), "in", dict(rays=.5, dust=.4)),
  ("S5c", ("l6", 0.0), "orbit", dict(rays=.6, dust=.5)),
  ("S6h1", ("l7", 0.0), "push", dict(glow=[.5, .45, .12], flick=.4)),
